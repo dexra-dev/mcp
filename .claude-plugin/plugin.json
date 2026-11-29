@@ -1,0 +1,37 @@
+{
+  "name": "dexra",
+  "version": "1.0.0",
+  "description": "Read-only Solana pool risk, actual Orca LP Position and proposed swap checks. Analytical tools require a Dexra account and may consume credits.",
+  "author": {
+    "name": "Dexra",
+    "email": "support@dexra.dev",
+    "url": "https://dexra.dev"
+  },
+  "homepage": "https://dexra.dev/agents",
+  "repository": "https://github.com/dexra-dev/mcp",
+  "license": "MIT",
+  "keywords": ["solana", "dexra", "pool-risk", "orca-position", "swap-preflight", "read-only"],
+  "icon": "./assets/logo-400.png",
+  "documentationUrl": "https://dexra.dev/docs/mcp",
+  "supportUrl": "https://github.com/dexra-dev/mcp/issues",
+  "privacyPolicyUrl": "https://dexra.dev/privacy",
+  "termsOfServiceUrl": "https://dexra.dev/terms",
+  "userConfig": {
+    "api_key": {
+      "type": "string",
+      "title": "Dexra API key",
+      "description": "Create a registered-account key at https://dexra.dev/app/keys. Analysis may consume credits; installation does not authorize spending.",
+      "required": true,
+      "sensitive": true
+    }
+  },
+  "mcpServers": {
+    "dexra": {
+      "type": "http",
+      "url": "https://api.dexra.dev/mcp",
+      "headers": {
+        "Authorization": "Bearer ${user_config.api_key}"
+      }
+    }
+  }
+}

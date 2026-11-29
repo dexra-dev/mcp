@@ -1,0 +1,21 @@
+{
+  "name": "dexra",
+  "version": "1.0.0",
+  "description": "Read-only Solana pool risk, actual Orca LP Position and proposed swap checks. Account API key required for analysis; metered calls consume credits.",
+  "mcpServers": {
+    "dexra": {
+      "httpUrl": "https://api.dexra.dev/mcp",
+      "headers": {
+        "Authorization": "Bearer ${DEXRA_API_KEY}"
+      }
+    }
+  },
+  "settings": [
+    {
+      "name": "Dexra API key",
+      "description": "Create a registered-account key at https://dexra.dev/app/keys. This grants account access, not permission to consume credits.",
+      "envVar": "DEXRA_API_KEY",
+      "sensitive": true
+    }
+  ]
+}
