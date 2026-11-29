@@ -4,6 +4,14 @@ Dexra provides read-only Solana checks for liquidity pools, Orca LP positions, t
 
 Connect to **`https://api.dexra.dev/mcp`** using Streamable HTTP. This repository contains client configs, the source of [`@dexra-dev/mcp`](https://www.npmjs.com/package/@dexra-dev/mcp), and an optional Agent Skill for pool, position and swap questions. See the [canonical MCP docs](https://dexra.dev/docs/mcp) for current setup and account details.
 
+## Install an agent plugin
+
+The Git repository also packages the same skill and hosted MCP connection for Agent Plugins v1 clients (Cursor, Kiro and compatible Hermes releases), Gemini CLI and Claude Code. Read the [installation, account configuration and removal guide](docs/plugins.md) before installing. The plugin version is `1.0.0`; the existing npm bridge stays at `0.2.1` and isn't required for these HTTP connections.
+
+Installation adds instructions and a connection definition. Analytical tools still require a registered-account API key and permission to consume credits. The portable manifest contains no credentials; use your client's native settings for account access. No package enables automatic tool approval.
+
+In Claude Code, install with `/plugin install dexra --marketplace dexra-dev/mcp`, then enter the account key through its sensitive plugin configuration prompt. See the guide for project scope and other clients.
+
 ## Connect the MCP server
 
 Add the endpoint in your client's remote HTTP MCP settings. Create an account and API key at [dexra.dev/app/keys](https://dexra.dev/app/keys) for analytical tools, then provide `Authorization: Bearer …` or `X-Api-Key` through your client's supported secret/config handling. Don't paste keys into an agent conversation, command history, public config or URL.

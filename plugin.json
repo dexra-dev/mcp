@@ -1,0 +1,15 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "dexra",
+  "version": "1.0.0",
+  "description": "Read-only Solana pool risk, actual Orca LP Position and proposed swap checks with Dexra. Analytical tools require an account API key and may consume credits.",
+  "author": {
+    "name": "Dexra",
+    "email": "support@dexra.dev",
+    "url": "https://dexra.dev"
+  },
+  "homepage": "https://dexra.dev/agents",
+  "repository": "https://github.com/dexra-dev/mcp",
+  "license": "MIT",
+  "keywords": ["solana", "dexra", "pool-risk", "orca-position", "swap-preflight", "read-only"]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "dexra-plugins",
+  "metadata": {
+    "description": "Dexra's canonical Solana risk skill and hosted MCP connection."
+  },
+  "owner": {
+    "name": "Dexra",
+    "email": "support@dexra.dev"
+  },
+  "plugins": [
+    {
+      "name": "dexra",
+      "source": "./",
+      "description": "Read-only Solana risk checks and the canonical dexra-solana-risk skill.",
+      "version": "1.0.0"
+    }
+  ]
+}
